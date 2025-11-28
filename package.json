@@ -1,0 +1,49 @@
+{
+  "name": "@lucianaib/codemind-mcp",
+  "version": "3.0.0",
+  "description": "CodeMind MCP server integrating GitCode API and Coze workflow to generate a mind map link for a project",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "gitcode",
+    "coze",
+    "mindmap"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lfrbmw/CodeMind-MCP.git"
+  },
+  "homepage": "https://github.com/lfrbmw/CodeMind-MCP",
+  "bugs": {
+    "url": "https://github.com/lfrbmw/CodeMind-MCP/issues"
+  },
+  "license": "MIT",
+  "bin": {
+    "codemind-mcp": "bin/codemind-mcp.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.2.0",
+    "undici": "^6.19.8",
+    "zod": "^3.23.8",
+    "unzipper": "^0.10.14",
+    "fs-extra": "^11.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.20",
+    "typescript": "^5.9.3",
+    "@types/unzipper": "^0.10.6"
+  }
+}
